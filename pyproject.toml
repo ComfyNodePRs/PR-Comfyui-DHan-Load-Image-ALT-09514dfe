@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-dhan-load-image-alt"
+version = "1.0.0"
+description = "Clipboard-friendly image and mask loader for ComfyUI."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/DHan315/Comfyui-DHan-Load-Image-ALT"
+"Bug Tracker" = "https://github.com/DHan315/Comfyui-DHan-Load-Image-ALT/issues"
+
+[tool.comfy]
+PublisherId = "dhan315"
+DisplayName = "Comfyui-DHan-Load-Image-ALT"
+Icon = ""
