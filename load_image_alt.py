@@ -58,5 +58,5 @@ NODE_CLASS_MAPPINGS = {
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "LoadImageALT": "Load Image ALT",
+    "LoadImageALT": "Comfyui-DHan-Load Image ALT",
 }
